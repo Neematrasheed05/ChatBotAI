@@ -1,0 +1,10 @@
+node_modules/
+.next/
+.build/
+.env
+.DS_Store
+*.log
+dist/
+out/
+build/
+.deploy/
